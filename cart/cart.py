@@ -7,6 +7,11 @@ PROMO_CODES = {
     "FRIDAY25": 25,
 }
 
+def summ(a, b):
+    return a + b
+
+123
+
 
 @dataclass(frozen=True)
 class Item:
