@@ -8,7 +8,9 @@ PROMO_CODES = {
 }
 
 def summ(a, b):
-    return a + B
+    return a + b
+
+123
 
 
 @dataclass(frozen=True)
