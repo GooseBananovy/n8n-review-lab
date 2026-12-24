@@ -14,7 +14,6 @@ class Item:
     title: str
     price: int  # kopecks
 
-#stupid comment
 
 class Cart:
     def __init__(self) -> None:
